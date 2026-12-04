@@ -642,6 +642,17 @@ h3 {
   gap: 4px 16px;
 }
 
+.contact-card .cards {
+  justify-content: center;
+  grid-template-columns: repeat(2, minmax(220px, 320px));
+}
+
+@media (max-width: 560px) {
+  .contact-card .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
 .btn {
   display: inline-block;
   margin-top: 28px;
