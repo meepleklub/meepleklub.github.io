@@ -669,11 +669,7 @@ h3 {
   background: linear-gradient(90deg, #243b5e 0%, #305885 100%);
 }
 
-footer {
-  padding: 0 16px 36px;
-  color: rgba(255, 255, 255, 0.85);
-  font-size: 0.95em;
-}
+/* Page load animation */
 
 .container {
   opacity: 0;
